@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">QMusic</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">首页</string>
+    <string name="nav_favorites">收藏</string>
+    <string name="nav_profile">我的</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">我的</string>
+    <string name="legal_and_privacy">法律与隐私</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="privacy_policy_description">了解我们如何保护您的隐私</string>
+    <string name="user_agreement">用户协议</string>
+    <string name="user_agreement_description">查看服务条款和使用规则</string>
+
+    <!-- Common -->
+    <string name="back">返回</string>
+</resources>
